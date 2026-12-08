@@ -34,8 +34,8 @@ Here are some ideas to get you started:
 <a href="https://sociabuzz.com/saputras" target="_blank">Sosiabuzz</a>
 
 #### Statistics
-[![mars22144](https://statistic-five.vercel.app/api?username=mars22144&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/mars22144/github-readme-stats#gh-dark-mode-only)
+[![mars22144](https://statistic-five.vercel.app/api?username=fauziaputra&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/fauziaputra/github-readme-stats#gh-dark-mode-only)
 
-![Top Langs](https://top-lang-nine.vercel.app/api/top-langs/?username=mars22144&theme=dark&layout=pie)
+![Top Langs](https://top-lang-nine.vercel.app/api/top-langs/?username=fauziaputra&theme=dark&layout=pie)
 
-[![Visitors](https://api.visitorbadge.io/api/visitors?path=mars22144&label=Visitor&countColor=%23263759&style=flat)](https://visitorbadge.io/status?path=mars22144)
+[![Visitors](https://api.visitorbadge.io/api/visitors?path=fauziaputra&label=Visitor&countColor=%23263759&style=flat)](https://visitorbadge.io/status?path=mars22144)
